@@ -1,0 +1,50 @@
+
+NATIONAL INFORMATICS CENTRE (NIC)
+STANDARD OPERATING PROCEDURE: e-OFFICE
+VERSION 4.2
+
+Section 1.1: Digital Signature Certificate (DSC) & eSign
+
+All electronic files moved for financial approval
+above Rs. 25,000 must be digitally signed using
+a Class-3 Digital Signature Certificate or
+Aadhaar-based eSign.
+
+Unsigned green-sheet notings on financial files
+will be treated as draft remarks and shall not
+be valid for audit clearance.
+
+Section 2.4: File Movement & Turnaround Time
+
+Routine administrative e-Files must not remain
+pending at any single desk for more than
+3 working days.
+
+Urgent e-Files marked with a Red Flag must be
+processed within 24 hours.
+
+If an officer is on leave for more than 2 days,
+they must activate the Auto-Forward / Link Officer
+delegation feature in e-Office settings.
+
+Section 3.2: VPN & Parichay Authentication Security
+
+Access to e-Office outside NICNET or SWAN is
+permitted only through the official NIC VPN client
+combined with Parichay Two-Factor Authentication.
+
+Sharing Parichay credentials or OTPs with
+subordinate staff is a violation of the
+Information Security Policy.
+
+Section 4.0: Digitization & Weed-Out of Physical Dak
+
+Once physical Dak is scanned at 200 DPI in PDF/A
+format, diarized in the e-Office Receipt module,
+and verified by the Central Registry Unit (CRU),
+the physical copy shall be retained in the CRU
+guard file for 6 months.
+
+After 6 months, non-statutory physical
+correspondence may be weeded out with the
+approval of the Section Officer.
